@@ -1,0 +1,45 @@
+<!-- ============================================= -->
+<!-- RATING POPUP MODAL COMPONENT -->
+<!-- ============================================= -->
+<div id="ratingModal" class="rating-modal">
+    <div class="rating-modal-content">
+        <div class="rating-modal-header">
+            <h2>Rate Your Experience</h2>
+            <button class="close-rating-modal">&times;</button>
+        </div>
+        <div class="rating-modal-body">
+            <p>How would you rate your experience with UCART?</p>
+            
+            <div class="star-rating-widget">
+                <div class="stars" id="ratingStars">
+                    <i class="far fa-star" data-rating="1"></i>
+                    <i class="far fa-star" data-rating="2"></i>
+                    <i class="far fa-star" data-rating="3"></i>
+                    <i class="far fa-star" data-rating="4"></i>
+                    <i class="far fa-star" data-rating="5"></i> 
+                </div>
+                <div class="rating-text" id="ratingText">Select your rating</div>
+            </div>
+            
+            <div class="rating-comment" id="commentSection">
+                <textarea 
+                    id="ratingComment" 
+                    placeholder="Optional: Share your feedback about UCART..."
+                    maxlength="500"
+                ></textarea>
+                <div class="char-count">
+                    <span id="charCount">0</span>/500 characters
+                </div>
+            </div>
+        </div>
+        <div class="rating-modal-footer">
+            <button class="submit-rating-btn" id="submitRating" disabled>
+                Submit Rating
+            </button>
+            <button class="skip-rating-btn" id="skipRating">
+                Maybe Later
+            </button>
+        </div>
+    </div>
+</div>
+

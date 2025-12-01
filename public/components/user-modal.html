@@ -1,0 +1,229 @@
+<!-- User Modal -->
+<div class="user-modal" id="userModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Welcome to U-CART</h2>
+            <button class="close-modal" id="closeModal">&times;</button>
+        </div>
+        <div class="modal-body">
+            <!-- Step Indicator -->
+            <div class="step-indicator">
+                <div class="step completed">1</div>
+                <div class="step-line"></div>
+                <div class="step">2</div>
+                <div class="step-line"></div>
+                <div class="step">3</div>
+                <div class="step-line"></div>
+                <div class="step">4</div>
+            </div>
+
+            <!-- Step 1: Login -->
+            <div class="step-content active" id="step1">
+                <div class="auth-options">
+                    <div class="auth-section">
+                        <h3>Log in to your account</h3>
+                        <form class="email-auth-form" id="authForm">
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Enter your email address">
+                            </div>
+                            <div class="form-group">
+                                <input type="password" id="password" name="password" placeholder="Enter your password">
+                            </div>
+                            <button type="submit" class="login-btn">Log in</button>
+                        </form>
+                        
+                        <div class="auth-help">
+                            <p>Don't have an account yet? <a href="#" class="signup-link">Sign up</a></p>
+                            <p><a href="#" class="forgot-password-link">Forgot your password?</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+<div class="auth-footer">
+    <p>By continuing, you agree to our 
+        <a href="#" class="legal-link terms-link" onclick="event.preventDefault(); viewFullTerms(); return false;">Terms of Service</a> and 
+        <a href="#" class="legal-link privacy-link" onclick="event.preventDefault(); viewFullPrivacy(); return false;">Privacy Policy</a>
+    </p>
+</div>
+            </div>
+
+<!-- Step 2: Signup Form -->
+<div class="step-content" id="step2">
+    <div class="auth-section">
+        <h3>Create your account</h3>
+        <form class="signup-form" id="signupForm">
+            <div class="form-group">
+                <input type="text" id="username" name="username" placeholder="Choose a username">
+            </div>
+            <div class="form-group">
+                <input type="email" id="signup-email" name="email" placeholder="Enter your email address">
+            </div>
+            <div class="form-group">
+                <input type="password" id="signup-password" name="password" placeholder="Create a password">
+            </div>
+            <div class="form-group">
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password">
+            </div>
+            
+            <div class="form-actions">
+                <button type="button" class="back-btn" id="backToLogin">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <button type="button" class="login-btn" id="toStep3">Next</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+            <!-- Step 3: Verification -->
+            <div class="step-content" id="step3">
+                <div class="auth-section">
+                    <h3>Verify your email</h3>
+                    <p style="text-align: center; color: var(--text-color); margin-bottom: 20px; opacity: 0.7;">We've sent a 6-digit code to your email</p>
+                    
+                    <div class="verification-container">
+                        <input type="text" class="verification-input" maxlength="1" data-index="1">
+                        <input type="text" class="verification-input" maxlength="1" data-index="2">
+                        <input type="text" class="verification-input" maxlength="1" data-index="3">
+                        <input type="text" class="verification-input" maxlength="1" data-index="4">
+                        <input type="text" class="verification-input" maxlength="1" data-index="5">
+                        <input type="text" class="verification-input" maxlength="1" data-index="6">
+                    </div>
+                    
+                    <button type="button" class="login-btn" id="toStep4">Proceed</button>
+                    
+                    <div class="auth-help">
+                        <p>Didn't receive the code? <a href="#" class="resend-code">Resend</a></p>
+                    </div>
+                </div>
+            </div>
+            
+<!-- Step 3.5: MFA Verification -->
+<div class="step-content" id="step3.5">
+    <div class="auth-section">
+        <h3>🔒 Two-Factor Authentication</h3>
+        <p style="text-align: center; color: var(--text-color); margin-bottom: 20px; opacity: 0.7;">
+            For your security, we've sent a 6-digit verification code to your email
+        </p>
+        <form class="mfa-form" id="mfaForm">
+            <div class="form-group">
+                <input type="text" id="mfaCode" name="mfa_code" 
+                       placeholder="Enter 6-digit code" 
+                       required maxlength="6"
+                       pattern="[0-9]{6}">
+            </div>
+            <button type="submit" class="login-btn verify-btn">Verify & Continue</button>
+        </form>
+        <div class="auth-help">
+            <p>Didn't receive the code? 
+               <a href="#" class="resend-mfa-code" style="color: #667eea; font-weight: bold;">
+                   Resend Code
+               </a>
+            </p>
+            <p><a href="#" class="back-to-login" onclick="navigateToStep(1)">Back to Login</a></p>
+        </div>
+    </div>
+</div>
+           <!-- Step 4: Terms and Privacy -->
+<div class="step-content" id="step4">
+    <div class="auth-section">
+        <h3>Terms & Privacy</h3>
+        
+        <div class="terms-container">
+            <div class="terms-section">
+                <h4>Terms of Service</h4>
+                <div id="terms-content">
+                    <!-- Content will be loaded from database -->
+                    Loading terms of service...
+                </div>
+                <button type="button" class="view-full-btn" onclick="viewFullTerms()" style="margin-top: 10px; background: none; border: none; color: #667eea; cursor: pointer; text-decoration: underline;">
+                    View Full Terms
+                </button>
+            </div>
+            
+            <div class="terms-section">
+                <h4>Privacy Policy</h4>
+                <div id="privacy-content">
+                    <!-- Content will be loaded from database -->
+                    Loading privacy policy...
+                </div>
+                <button type="button" class="view-full-btn" onclick="viewFullPrivacy()" style="margin-top: 10px; background: none; border: none; color: #667eea; cursor: pointer; text-decoration: underline;">
+                    View Full Privacy Policy
+                </button>
+            </div>
+        </div>
+        
+        <div class="checkbox-group">
+            <input type="checkbox" id="agreeTerms" required>
+            <label for="agreeTerms">I have read and agree to the Terms of Service and Privacy Policy</label>
+        </div>
+        
+        <button type="button" class="login-btn" id="toStep5">Proceed</button>
+    </div>
+</div>
+
+            <!-- Step 5: Review Information & CAPTCHA -->
+            <div class="step-content" id="step5">
+                <div class="auth-section">
+                    <h3>Final Security Check</h3>
+                    
+                    <div class="review-info">
+                        <div class="info-item">
+                            <div class="info-label">Username:</div>
+                            <div class="info-value" id="review-username">-</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">Email:</div>
+                            <div class="info-value" id="review-email">-</div>
+                        </div>
+                    </div>
+                    
+                    <!-- CAPTCHA Section -->
+                    <div class="captcha-section">
+                        <div class="form-group">
+                            <label for="captchaInput" style="display: block; margin-bottom: 10px; font-weight: bold;">
+                                Please enter the security code below:
+                            </label>
+                            
+                            <div class="captcha-container" style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px; padding: 10px; background: #f8f9fa; border-radius: 8px;">
+                                <img src="../assets/captcha.php"  
+                                    id="captchaImage" 
+                                    alt="CAPTCHA Code" 
+                                    style="border: 1px solid #ddd; border-radius: 4px; height: 50px;">
+                                <button type="button" 
+                                        class="refresh-captcha" 
+                                        onclick="refreshCaptcha()" 
+                                        title="Refresh CAPTCHA"
+                                        style="background: #667eea; border: none; border-radius: 4px; color: white; padding: 8px 12px; cursor: pointer;">
+                                    <i class="fas fa-redo"></i>
+                                </button>
+                            </div>
+                            
+                            <input type="text" 
+                                id="captchaInput" 
+                                name="captcha" 
+                                placeholder="Enter the code shown above" 
+                                required 
+                                maxlength="6"
+                                style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 4px; font-size: 16px; text-transform: uppercase;">
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="login-btn" id="createAccount" style="margin-top: 20px;">
+                        Create Account
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 6: Success -->
+            <div class="step-content" id="step6">
+                <div class="success-message">
+                    <div class="success-icon">✓</div>
+                    <h3>Account Created Successfully!</h3>
+                    <p>Your U-CART account has been created. You can now start shopping.</p>
+                    <button type="button" class="login-btn" id="goToDashboard">Go to Homepage</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

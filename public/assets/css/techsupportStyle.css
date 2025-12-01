@@ -1,0 +1,767 @@
+/* Tech Support Styles */
+.techsupport-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Support Hero */
+.support-hero {
+    color:rgb(46, 46, 156);
+    padding: 40px 40px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}   
+
+.hero-content h1 {
+    font-size: 2.5em;   
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.support-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* Quick Solutions */
+.quick-solutions {
+    margin-bottom: 50px;
+}
+
+.solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.solution-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.solution-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    border-color: #667eea;
+}
+
+.solution-icon {
+    font-size: 2.5em;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.solution-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.solution-card p {
+    color: #718096;
+    line-height: 1.5;
+}
+
+/* Ticket Section */
+.ticket-section {
+    margin-bottom: 50px;
+}
+
+.ticket-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.ticket-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ticket-header h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.ticket-header p {
+    color: #718096;
+    font-size: 1.1em;
+}
+
+/* Ticket Form */
+.ticket-form {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 0.85em;
+    color: #718096;
+    margin-top: 5px;
+}
+
+/* System Info */
+.system-info {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.system-info h4 {
+    margin-bottom: 15px;
+    color: #4a5568;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item label {
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+/* Emergency Contact */
+.emergency-contact {
+    margin-bottom: 50px;
+}
+
+.emergency-card {
+    background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.emergency-icon {
+    font-size: 3em;
+}
+
+.emergency-content h3 {
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.emergency-contacts {
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Solution Modal */
+.solution-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+}
+
+.solution-modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    padding: 25px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: #2d3748;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-body ol {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.modal-body li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Priority Indicators */
+.priority-low { border-left: 4px solid #48bb78; }
+.priority-medium { border-left: 4px solid #ed8936; }
+.priority-high { border-left: 4px solid #f56565; }
+.priority-urgent { border-left: 4px solid #e53e3e; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .support-hero {
+        padding: 40px 20px;
+    }
+    
+    .support-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .solutions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .emergency-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .emergency-contacts {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .ticket-card {
+        padding: 20px;
+    }
+}
+/* User Status Styles */
+.user-status-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin: 15px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.status-verified {
+  background: linear-gradient(135deg, #68d391 0%, #38a169 100%);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(56, 161, 105, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.status-unverified {
+  background: linear-gradient(135deg, #f6ad55 0%, #dd6b20 100%);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(221, 107, 32, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+
+.guest-notice {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+    backdrop-filter: blur(10px);
+}
+
+/* Verification Alert */
+.verification-alert {
+    background: #feebc8;
+    border: 2px solid #ed8936;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.alert-icon {
+    font-size: 2em;
+    color: #ed8936;
+}
+
+.alert-content h3 {
+    margin-bottom: 5px;
+    color: #744210;
+}
+
+.alert-content p {
+    color: #744210;
+    margin-bottom: 10px;
+}
+
+/* Benefits Section */
+.benefits-section {
+    margin: 40px 0;
+}
+
+.benefits-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.benefits-card h3 {
+    margin-bottom: 25px;
+    color: #2d3748;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.benefit {
+    text-align: center;
+}
+
+.benefit i {
+    font-size: 2.5em;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.benefit h4 {
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.benefit p {
+    color: #718096;
+    line-height: 1.5;
+}
+
+.benefits-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+/* ============================
+   Role Badges (Enhanced Look)
+   ============================ */
+.role-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.role-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Admin Badge ===== */
+.role-admin {
+  background: linear-gradient(135deg, #f56565 0%, #c53030 100%);
+  box-shadow: 0 2px 6px rgba(229, 62, 62, 0.4);
+}
+
+/* ===== Tech Support Badge ===== */
+.role-tech {
+  background: linear-gradient(135deg, #4299e1 0%, #2b6cb0 100%);
+  box-shadow: 0 2px 6px rgba(66, 153, 225, 0.4);
+}
+
+/* ===== End User Badge ===== */
+.role-user {
+  background: linear-gradient(135deg, #a0aec0 0%, #4a5568 100%);
+  box-shadow: 0 2px 6px rgba(113, 128, 150, 0.4);
+}
+
+
+/* Staff Dashboard */
+.staff-dashboard {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.dashboard-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.dashboard-stat {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.dashboard-stat .stat-icon {
+    font-size: 2em;
+    color: #667eea;
+}
+
+.stat-info .stat-number {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #2d3748;
+}
+
+.stat-info .stat-label {
+    color: #718096;
+    font-size: 0.9em;
+}
+
+/* Add these to your existing techsupportStyle.css */
+
+.tech-chat-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.tech-chat-widget .chat-toggle {
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(229, 62, 62, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.tech-chat-widget .chat-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(229, 62, 62, 0.6);
+}
+
+.tech-chat-widget .chat-badge {
+    background: #48bb78;
+    color: white;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Tech Support Styles */
+.tech-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.availability-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.toggle-slider {
+    width: 40px;
+    height: 20px;
+    background: #ccc;
+    border-radius: 20px;
+    position: relative;
+    transition: background 0.3s;
+}
+
+.toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: white;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s;
+}
+
+.availability-toggle input:checked + .toggle-slider {
+    background: #48bb78;
+}
+
+.availability-toggle input:checked + .toggle-slider::before {
+    transform: translateX(20px);
+}
+
+.availability-toggle input {
+    display: none;
+}
+
+.btn-refresh {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-refresh:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Conversation List */
+.conversation-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.conversation-item:hover {
+    background: #f7fafc;
+}
+
+.conversation-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.user-name {
+    font-weight: bold;
+    color: #2d3748;
+}
+
+.message-count {
+    background: #edf2f7;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+}
+
+.conversation-preview {
+    color: #718096;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.conversation-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.conversation-time {
+    font-size: 0.8rem;
+    color: #a0aec0;
+}
+
+.btn-reply {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.btn-reply:hover {
+    background: #5a67d8;
+}
+
+.no-conversations {
+    text-align: center;
+    padding: 40px 20px;
+    color: #a0aec0;
+}
+
+.no-conversations i {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+/* Tech Reply Area */
+.tech-reply-area {
+    background: white;
+    border-top: 1px solid #e2e8f0;
+}
+
+.tech-reply-header {
+    padding: 10px 15px;
+    background: #f7fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tech-reply-header h4 {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #4a5568;
+}

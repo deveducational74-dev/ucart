@@ -1,0 +1,244 @@
+/* ============================================= */
+/* RATING POPUP STYLES */
+/* ============================================= */
+
+.rating-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 10002;
+    align-items: center;
+    justify-content: center;
+}
+
+.rating-modal.active {
+    display: flex;
+}
+
+.rating-modal-content {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+.rating-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.rating-modal-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.close-rating-modal {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-rating-modal:hover {
+    color: #333;
+}
+
+.rating-modal-body p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: .9rem;
+}
+
+/* Star Rating Styles */
+.star-rating-widget {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.stars i {
+    font-size: 2.5rem;
+    color: #ddd;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.stars i:hover {
+    transform: scale(1.1);
+}
+
+.stars i.active {
+    color: #ffc107;
+}
+
+.rating-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    min-height: 20px;
+}
+
+/* Comment Section */
+.rating-comment {
+    margin-top: 10px;
+}
+
+#ratingComment {
+    width: 100%;
+    height: 100px;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 12px;
+    transition: border-color 0.3s ease;
+}
+
+#ratingComment:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 0.7rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Footer Buttons */
+.rating-modal-footer {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.submit-rating-btn, .skip-rating-btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.submit-rating-btn {
+    background: linear-gradient(135deg, #141e48 0%, #48157b 100%);
+    color: white;
+}
+
+.submit-rating-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.submit-rating-btn:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.skip-rating-btn {
+    background: #f8f9fa;
+    color: #666;
+    border: 2px solid #e2e8f0;
+}
+
+.skip-rating-btn:hover {
+    background: #e9ecef;
+    color: #333;
+}
+
+/* Rating Messages */
+.rating-message {
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.rating-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.rating-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Dark Mode Support */
+body.dark-mode .rating-modal-content {
+    background: #2d3748;
+    color: white;
+}
+
+body.dark-mode .rating-modal-header h2 {
+    color: white;
+}
+
+body.dark-mode .rating-modal-body p {
+    color: #cbd5e0;
+}
+
+body.dark-mode .rating-text {
+    color: white;
+}
+
+body.dark-mode #ratingComment {
+    background: #4a5568;
+    border-color: #718096;
+    color: white;
+}
+
+body.dark-mode .skip-rating-btn {
+    background: #4a5568;
+    color: #cbd5e0;
+    border-color: #718096;
+}
+
+body.dark-mode .skip-rating-btn:hover {
+    background: #718096;
+    color: white;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
